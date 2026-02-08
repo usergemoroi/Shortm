@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/ANTIBAN" android:background="@color/main" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:id="@id/watermark111" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_alignParentTop="true">
+        <TextView android:textColor="@color/black" android:gravity="center" android:id="@id/textroot" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/activity_navigation_textroot_text" />
+        <ImageView android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginBottom="5.0dip" android:src="@drawable/outline_gpp_good_24" android:layout_marginStart="5.0dip" app:tint="@color/main" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/imenu1" android:background="@android:color/transparent" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom_bar_container" android:layout_below="@id/watermark111">
+        <ScrollView android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <include layout="@layout/activity_main" />
+        </ScrollView>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/imenu2" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom_bar_container" android:layout_below="@id/watermark111">
+        <ScrollView android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+            <include layout="@layout/activity_other" />
+        </ScrollView>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/bottom_bar_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@id/progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:forceDarkAllowed="true" app:indicatorColor="@color/blazered" app:trackColor="@color/btngray" />
+        <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@id/bottomNavigationView" android:background="#ff1e1f21" android:layout_width="fill_parent" android:layout_height="wrap_content" app:itemIconTint="@color/bottom_nav_item_color_selector" app:itemTextColor="@color/bottom_nav_item_color_selector" app:labelVisibilityMode="selected" app:menu="@menu/bottom_nav_menu" />
+    </LinearLayout>
+</RelativeLayout>

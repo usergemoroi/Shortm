@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/fps_chip_group" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.google.android.material.chip.Chip android:textColor="@color/white" android:id="@id/fps60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/esp_visual_fps30_text" android:layout_alignParentStart="true" app:chipBackgroundColor="#4dffffff" app:chipStrokeColor="@color/chip_stroke_color_selector" app:chipStrokeWidth="1.0dip" style="@style/Widget.MaterialComponents.Chip.Choice" />
+            <com.google.android.material.chip.Chip android:textColor="@color/white" android:id="@id/fps120" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/esp_visual_fps60_text" android:layout_centerHorizontal="true" app:chipBackgroundColor="#4dffffff" app:chipStrokeColor="@color/chip_stroke_color_selector" app:chipStrokeWidth="1.0dip" style="@style/Widget.MaterialComponents.Chip.Choice" />
+            <com.google.android.material.chip.Chip android:textColor="@color/white" android:id="@id/fps130" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/_120fps" android:layout_alignParentEnd="true" app:chipBackgroundColor="#4dffffff" app:chipStrokeColor="@color/chip_stroke_color_selector" app:chipStrokeWidth="1.0dip" style="@style/Widget.MaterialComponents.Chip.Choice" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/menuloho" style="@style/SwitchRowLayout">
+            <ImageView android:id="@id/imgfixed" android:src="@drawable/protection" style="@style/SwitchIcon" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isfixed" android:layout_toEndOf="@id/imgfixed">
+                <TextView android:text="@string/protection_logo" style="@style/SwitchTitle" />
+                <TextView android:text="@string/protection_logoo" style="@style/SwitchSubtitle" />
+            </LinearLayout>
+            <Switch android:id="@id/isfixed" style="@style/MenuSwitch" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/menuisland" style="@style/SwitchRowLayout">
+            <ImageView android:id="@id/imgisland" android:src="@drawable/baseline_auto_fix_high_24" style="@style/SwitchIcon" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isisland" android:layout_toEndOf="@id/imgisland">
+                <TextView android:text="@string/block_report_island" style="@style/SwitchTitle" />
+                <TextView android:text="@string/block_report_islandd" style="@style/SwitchSubtitle" />
+            </LinearLayout>
+            <Switch android:id="@id/isisland" style="@style/MenuSwitch" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/menu_enable_esp" style="@style/SwitchRowLayout">
+            <ImageView android:id="@id/img_enable_esp" android:src="@drawable/ic_version_global" style="@style/SwitchIcon" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isenableesp" android:layout_toEndOf="@id/img_enable_esp">
+                <TextView android:text="@string/esp_visual_isenableesp_text" style="@style/SwitchTitle" />
+                <TextView android:text="@string/esp_visual_isenableesp_textt" style="@style/SwitchSubtitle" />
+            </LinearLayout>
+            <Switch android:id="@id/isenableesp" style="@style/MenuSwitch" />
+        </RelativeLayout>
+        <View android:background="#ff4a4a4a" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isline" android:text="@string/esp_visual_isline_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isBox" android:text="@string/esp_visual_isBox_text" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isskeleton" android:text="@string/esp_visual_isskeleton_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/ishealth" android:text="@string/esp_visual_ishealth_text" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isName" android:text="@string/esp_visual_isName_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/ishead" android:text="@string/esp_visual_ishead_text" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isweaponicon" android:text="@string/esp_visual_isweaponicon_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isweapon" android:text="@string/esp_visual_isweapon_text" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/is360Alert" android:text="@string/esp_visual_isalert_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isOlert" android:text="@string/isOlert" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isUID" android:text="@string/isUID" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isNation" android:text="@string/isNation" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isthrowables" android:text="@string/esp_visual_isthrowables_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isdistance" android:text="@string/esp_visual_isdistance_text" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/fightmode" android:text="@string/esp_visual_isfightmode_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/islootbox" android:text="@string/esp_visual_islootboxitmes_text" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isdotsskel" android:text="@string/esp_visual_isshowmap_text" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isnobot" android:text="@string/esp_visual_isnobot_text" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <View android:background="#ff4a4a4a" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" />
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isdog" android:text="DOGS" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/ismitem" android:text="SUPPLY CRATE" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/isdocument" android:text="DOCUMENT CRATE" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isweaponcrate" android:text="WEAPON CRATE" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/ismedical" android:text="MEDICAL CRATE" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isDEBUG" android:text="DEBUG" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout android:visibility="gone" style="@style/EspSwitchRow">
+                <Switch android:id="@id/makescreen" android:text="test fnc" style="@style/EspSwitchStyle" />
+                <Switch android:id="@id/isisdj" android:text="nothing" style="@style/EspSwitchStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
