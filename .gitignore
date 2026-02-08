@@ -1,0 +1,41 @@
+# APK build tools
+apktool.jar
+uber-apk-signer.jar
+
+# Backup files
+*.apk.bak
+*.bak
+
+# APK signature files
+*.idsig
+*-aligned-*
+*-debugSigned*
+
+# Temporary APK files
+SHTORMmod-unsigned.apk.bak
+
+# Decompilation build artifacts
+decompiled/apktool_output/build/
+decompiled/apktool_output/original/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Logs
+*.log
