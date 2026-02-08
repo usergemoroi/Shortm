@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/items1" android:visibility="visible" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:textColor="@color/white" android:id="@id/itemscheckall" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/check_all" android:layout_weight="1.0" style="@style/Widget.Material3.Button.TextButton" />
+                <Button android:textColor="#ffafafaf" android:id="@id/itemsblockall" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/none_all" android:layout_weight="1.0" style="@style/Widget.Material3.Button.TextButton" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <TextView android:text="@string/special_item" style="@style/ItemGroupTitle" />
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Crate" android:text="@string/esp_inventory_Crate_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Airdrop" android:text="@string/esp_inventory_Airdrop_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/DropPlane" android:text="@string/esp_inventory_DropPlane_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/FlareGun" android:text="@string/esp_inventory_FlareGun_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/lootbox" android:text="@string/esp_inventory_lootbox_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <TextView android:text="@string/scopes" style="@style/ItemGroupTitle" />
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/x2" android:text="@string/esp_inventory_x2_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/x3" android:text="@string/esp_inventory_x3_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/x4" android:text="@string/esp_inventory_x4_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/x6" android:text="@string/esp_inventory_x6_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/x8" android:text="@string/esp_inventory_x8_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/reddot" android:text="@string/esp_inventory_reddot_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/hollow" android:text="@string/esp_inventory_hollow_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/canted" android:text="@string/esp_inventory_canted_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <TextView android:text="@string/ar_weapons" style="@style/ItemGroupTitle" />
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/m416" android:text="@string/esp_inventory_m416_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/AKM" android:text="@string/esp_inventory_AKM_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/M16A4" android:text="@string/esp_inventory_M16A4_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/M762" android:text="@string/esp_inventory_M762_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/SCARL" android:text="@string/esp_inventory_SCARL_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/AC32" android:text="@string/esp_inventory_AC32_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/AUG" android:text="@string/esp_inventory_AUG_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/HoneyBadger" android:text="@string/esp_inventory_HoneyBadger_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/G36C" android:text="@string/esp_inventory_G36C_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Groza" android:text="@string/esp_inventory_Groza_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/QBZ" android:text="@string/esp_inventory_QBZ_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/FAMAS" android:text="@string/esp_inventory_FAMAS_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <TextView android:text="@string/smg_weapons" style="@style/ItemGroupTitle" />
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/UMP" android:text="@string/esp_inventory_UMP_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/TommyGun" android:text="@string/esp_inventory_TommyGun_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/vector" android:text="@string/esp_inventory_vector_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/MP5K" android:text="@string/esp_inventory_MP5K_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/P90" android:text="@string/esp_inventory_P90_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/UZI" android:text="@string/esp_inventory_UZI_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/bizon" android:text="@string/esp_inventory_bizon_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <ScrollView android:id="@id/lyvehicle" android:visibility="gone" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:textColor="@color/white" android:id="@id/mobilscheckall" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/check_all" android:layout_weight="1.0" style="@style/Widget.Material3.Button.TextButton" />
+                <Button android:textColor="#ffafafaf" android:id="@id/mobilsblockall" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/none_all" android:layout_weight="1.0" style="@style/Widget.Material3.Button.TextButton" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/UTV" android:text="@string/esp_inventory_UTV_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/MonsterTruck" android:text="@string/esp_inventory_MonsterTruck_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Buggy" android:text="@string/esp_inventory_Buggy_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/UAZ" android:text="@string/esp_inventory_UAZ_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Trike" android:text="@string/esp_inventory_Trike_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Jet" android:text="@string/esp_inventory_Jet_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/CoupeRB" android:text="@string/esp_inventory_CoupeRB_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Motorglider" android:text="@string/esp_inventory_Motorglider_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Bike" android:text="@string/esp_inventory_Bike_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Dacia" android:text="@string/esp_inventory_Dacia_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Boat" android:text="@string/esp_inventory_Boat_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Bus" android:text="@string/esp_inventory_Bus_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Mirado" android:text="@string/esp_inventory_Mirado_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Snowbike" android:text="@string/esp_inventory_Snowbike_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Scooter" android:text="@string/esp_inventory_Scooter_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Rony" android:text="@string/esp_inventory_Rony_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Snowmobile" android:text="@string/esp_inventory_Snowmobile_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/Tempo" android:text="@string/esp_inventory_Tempo_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/Truck" android:text="@string/esp_inventory_Truck_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/LadaNiva" android:text="@string/esp_inventory_LadaNiva_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+            <LinearLayout style="@style/EspSwitchRow">
+                <Switch android:id="@id/BRDM" android:text="@string/esp_inventory_BRDM_text" style="@style/ItemSwitchStyle" />
+                <Switch android:id="@id/ATV" android:text="@string/esp_inventory_ATV_text" style="@style/ItemSwitchStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

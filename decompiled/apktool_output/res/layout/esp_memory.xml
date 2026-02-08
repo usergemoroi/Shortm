@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/white" android:layout_gravity="center" android:id="@id/aimpresdk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/please_upgrade_to_premium" />
+        <LinearLayout android:orientation="vertical" android:id="@id/memsec" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/reducerecoil_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isreducerecoil" android:layout_toEndOf="@id/reducerecoil_icon">
+                    <TextView android:text="@string/less_recoil" style="@style/SwitchTitle" />
+                    <TextView android:text="Reduces weapon recoil" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/isreducerecoil" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/zerorecoil_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/iszerorecoil" android:layout_toEndOf="@id/zerorecoil_icon">
+                    <TextView android:text="Zero Recoil" style="@style/SwitchTitle" />
+                    <TextView android:text="No recoil at all" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/iszerorecoil" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/magichead_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/ismagichead" android:layout_toEndOf="@id/magichead_icon">
+                    <TextView android:text="@string/magic_bullet_head" style="@style/SwitchTitle" />
+                    <TextView android:text="Instant hit target" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/ismagichead" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/fastshoot_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isfastshoot" android:layout_toEndOf="@id/fastshoot_icon">
+                    <TextView android:text="Fast Shoot" style="@style/SwitchTitle" />
+                    <TextView android:text="Decrease shoot interval" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/isfastshoot" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/hitx_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/ishitx" android:layout_toEndOf="@id/hitx_icon">
+                    <TextView android:text="@string/hit_x_effect" style="@style/SwitchTitle" />
+                    <TextView android:text="Maximize hit effect" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/ishitx" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/smallcross_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/issmallcross" android:layout_toEndOf="@id/smallcross_icon">
+                    <TextView android:text="@string/small_crosshair" style="@style/SwitchTitle" />
+                    <TextView android:text="@string/reduces_size_of_crosshairs" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/issmallcross" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/noshake_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isnoshake" android:layout_toEndOf="@id/noshake_icon">
+                    <TextView android:text="No Shake" style="@style/SwitchTitle" />
+                    <TextView android:text="Remove camera shake" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/isnoshake" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/aimlock_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isaimlock" android:layout_toEndOf="@id/aimlock_icon">
+                    <TextView android:text="@string/aimbot_100m" style="@style/SwitchTitle" />
+                    <TextView android:text="@string/increases_aiming_speed" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/isaimlock" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/fastswitch_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isfastswitch" android:layout_toEndOf="@id/fastswitch_icon">
+                    <TextView android:text="Fast Switch" style="@style/SwitchTitle" />
+                    <TextView android:text="Instant weapon switch" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/isfastswitch" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/showdamage_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isshowdamage" android:layout_toEndOf="@id/showdamage_icon">
+                    <TextView android:text="Show Damage" style="@style/SwitchTitle" />
+                    <TextView android:text="Display hit damage" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/isshowdamage" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/nofog_icon" android:src="@drawable/injecton" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/isnofog" android:layout_toEndOf="@id/nofog_icon">
+                    <TextView android:text="No Fog" style="@style/SwitchTitle" />
+                    <TextView android:text="Remove weather fog" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/isnofog" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <View style="@style/Divider" />
+            <LinearLayout style="@style/SeekBarLayout">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:text="@string/wide_view" style="@style/SeekBarTitle" />
+                    <TextView android:id="@id/rangetextwide" android:layout_width="wrap_content" style="@style/SeekBarValue" />
+                </LinearLayout>
+                <SeekBar android:id="@id/rangewide" android:max="8" android:progress="0" style="@style/MenuSeekBar" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

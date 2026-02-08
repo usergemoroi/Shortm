@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/aimsec" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/bullettrack_icon" android:src="@drawable/ic_gun" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/bullettrack" android:layout_toEndOf="@id/bullettrack_icon">
+                    <TextView android:text="@string/bullet_tracking" style="@style/SwitchTitle" />
+                    <TextView android:text="@string/bulleter" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/bullettrack" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout android:visibility="gone" style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/aimbot_icon" android:src="@drawable/ic_predict" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/aimbot" android:layout_toEndOf="@id/aimbot_icon">
+                    <TextView android:text="@string/aembot" style="@style/SwitchTitle" />
+                    <TextView android:text="@string/aembott" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/aimbot" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <View style="@style/Divider" />
+            <RelativeLayout style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/aimknocked_icon" android:src="@drawable/ic_knock" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/aimknocked" android:layout_toEndOf="@id/aimknocked_icon">
+                    <TextView android:text="@string/ignore_knocked" style="@style/SwitchTitle" />
+                    <TextView android:text="@string/ignore_aiming_when_knock" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/aimknocked" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <RelativeLayout style="@style/SwitchRowLayout">
+                <ImageView android:id="@id/aimignorebot_icon" android:src="@drawable/ic_robot" style="@style/SwitchIcon" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_toStartOf="@id/aimignorebot" android:layout_toEndOf="@id/aimignorebot_icon">
+                    <TextView android:text="@string/ignore_bot" style="@style/SwitchTitle" />
+                    <TextView android:text="@string/ignores_aiming_at_bots" style="@style/SwitchSubtitle" />
+                </LinearLayout>
+                <Switch android:id="@id/aimignorebot" style="@style/MenuSwitch" />
+            </RelativeLayout>
+            <View style="@style/Divider" />
+            <LinearLayout style="@style/SeekBarLayout">
+                <LinearLayout style="@style/SeekBarTextLayout">
+                    <TextView android:text="@string/tycrand" style="@style/SeekBarTitle" />
+                    <TextView android:id="@id/rangetext" style="@style/SeekBarValue" />
+                </LinearLayout>
+                <SeekBar android:id="@id/range" android:max="220" style="@style/MenuSeekBar" />
+            </LinearLayout>
+            <LinearLayout style="@style/SeekBarLayout">
+                <LinearLayout style="@style/SeekBarTextLayout">
+                    <TextView android:text="@string/tycranddd" style="@style/SeekBarTitle" />
+                    <TextView android:id="@id/distancetext" style="@style/SeekBarValue" />
+                </LinearLayout>
+                <SeekBar android:id="@id/distances" android:max="600" style="@style/MenuSeekBar" />
+            </LinearLayout>
+            <LinearLayout style="@style/SeekBarLayout">
+                <LinearLayout style="@style/SeekBarTextLayout">
+                    <TextView android:text="@string/sosiedj" style="@style/SeekBarTitle" />
+                    <TextView android:id="@id/bulletspeedtext" style="@style/SeekBarValue" />
+                </LinearLayout>
+                <SeekBar android:id="@id/bulletspeed" android:max="1000" style="@style/MenuSeekBar" />
+            </LinearLayout>
+            <LinearLayout style="@style/SeekBarLayout">
+                <LinearLayout style="@style/SeekBarTextLayout">
+                    <TextView android:text="@string/sosieddj" style="@style/SeekBarTitle" />
+                    <TextView android:id="@id/recoiltext2" style="@style/SeekBarValue" />
+                </LinearLayout>
+                <SeekBar android:id="@id/Recoil2" android:max="100" style="@style/MenuSeekBar" />
+            </LinearLayout>
+            <View style="@style/Divider" />
+            <TextView android:text="@string/target_aiming" style="@style/RadioGroupTitle" />
+            <RadioGroup android:id="@id/aimbotmode" style="@style/MenuRadioGroup">
+                <RadioButton android:id="@id/radioButton" android:tag="1" android:checked="true" android:text="@string/esp_aimbot_radioButton_text" style="@style/MenuRadioButton" />
+                <RadioButton android:id="@id/radioButton2" android:tag="2" android:text="@string/esp_aimbot_radioButton2_text" style="@style/MenuRadioButton" />
+                <RadioButton android:id="@id/radioButton3" android:tag="3" android:text="@string/esp_aimbot_radioButton3_text" style="@style/MenuRadioButton" />
+            </RadioGroup>
+            <TextView android:text="@string/aiming_priority" style="@style/RadioGroupTitle" />
+            <RadioGroup android:id="@id/aimby" style="@style/MenuRadioGroup">
+                <RadioButton android:id="@id/radioButton9" android:tag="1" android:checked="true" android:text="@string/esp_aimbot_radioButton9_text" style="@style/MenuRadioButton" />
+                <RadioButton android:id="@id/radioButton4" android:tag="0" android:text="@string/esp_aimbot_radioButton4_text" style="@style/MenuRadioButton" />
+            </RadioGroup>
+            <TextView android:text="@string/aim_trigger_mode" style="@style/RadioGroupTitle" />
+            <RadioGroup android:id="@id/aimwhen" style="@style/MenuRadioGroup">
+                <RadioButton android:id="@id/radioButton5" android:tag="3" android:checked="true" android:text="@string/esp_aimbot_radioButton5_text" style="@style/MenuRadioButton" />
+                <RadioButton android:id="@id/radioButton6" android:tag="1" android:text="@string/esp_aimbot_radioButton6_text" style="@style/MenuRadioButton" />
+                <RadioButton android:id="@id/radioButton7" android:tag="2" android:text="@string/esp_aimbot_radioButton7_text" style="@style/MenuRadioButton" />
+            </RadioGroup>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
